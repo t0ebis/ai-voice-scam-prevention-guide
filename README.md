@@ -25,6 +25,10 @@ A scammer takes a few seconds of a person's real voice, from a social media vide
 
 An outline for a 30 minute talk for citizens is in guides/talk-outline-for-citizens.md
 
+## The full presentation
+
+This repo also holds a written guide drawn from the 85 slide presentation "AI and Crime," covering AI basics, generated faces and images, sextortion prevention, and voice manipulation prevention: see presentation/ai-and-crime-guide.md
+
 ## License
 
 MIT. Use these guides freely to teach others, with credit.
